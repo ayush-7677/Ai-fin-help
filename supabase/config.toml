@@ -1,0 +1,4 @@
+project_id = "sdhwuwulcppeiddyrisl"
+
+[functions.financial-advisor]
+verify_jwt = false
