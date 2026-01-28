@@ -1,53 +1,157 @@
-# Welcome to your Lovable project
+# Cash Coach Spark
 
-## Project info
+A modern financial management and advisory application built with React, TypeScript, and Vite. Get personalized financial advice through our AI-powered chat interface while tracking budgets, spending trends, and financial metrics.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+- 💰 **Budget Tracking** - Visualize and manage your budget with interactive charts
+- 📊 **Spending Trends** - Monitor your spending patterns over time
+- 💬 **Financial Chat** - Get personalized financial advice from an AI advisor
+- 📈 **Financial Metrics** - Track key financial indicators and metrics
+- 💳 **Transaction Management** - View and manage your transactions
+- 🎨 **Modern UI** - Beautiful interface built with shadcn/ui components
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- **Frontend Framework**: React 18+ with TypeScript
+- **Build Tool**: Vite
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui
+- **Database/Auth**: Supabase
+- **Testing**: Vitest
+- **Package Manager**: Bun (or npm)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Prerequisites
 
-Changes made via Lovable will be committed automatically to this repo.
+Before you begin, ensure you have installed:
+- **Node.js 18+** or **Bun 1.0+**
+- **Git**
 
-**Use your preferred IDE**
+[Install Node.js with nvm](https://github.com/nvm-sh/nvm#installing-and-updating) or [Install Bun](https://bun.sh)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Installation
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Step 1: Clone the repository
+```bash
+git clone https://github.com/ayush-7677/cash-coach-spark.git
+cd cash-coach-spark
+```
 
-Follow these steps:
+### Step 2: Install dependencies
+Using Bun (recommended):
+```bash
+bun install
+```
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Or using npm:
+```bash
+npm install
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Step 3: Set up environment variables
+Create a `.env.local` file in the root directory with your Supabase credentials:
+```
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Running Locally
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Start the development server with hot module replacement:
+
+```bash
+bun run dev
+# or
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at `http://localhost:5173`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Building for Production
 
-**Use GitHub Codespaces**
+Create an optimized production build:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
+```bash
+bun run build
+# or
+npm run build
+```
+
+The built files will be in the `dist/` directory.
+
+### Preview Production Build
+
+```bash
+bun run preview
+# or
+npm run preview
+```
+
+## Available Scripts
+
+- `bun run dev` - Start development server
+- `bun run build` - Build for production
+- `bun run preview` - Preview production build
+- `bun run lint` - Run ESLint
+- `bun run test` - Run tests once
+- `bun run test:watch` - Run tests in watch mode
+
+## Project Structure
+
+```
+src/
+├── components/          # React components
+│   ├── ui/             # shadcn/ui components
+│   ├── BudgetChart.tsx
+│   ├── FinancialChat.tsx
+│   ├── MetricCard.tsx
+│   ├── SpendingTrend.tsx
+│   └── TransactionList.tsx
+├── pages/              # Page components
+├── hooks/              # Custom React hooks
+├── integrations/       # External service integrations (Supabase)
+├── lib/                # Utility functions
+├── test/               # Test files
+├── App.tsx             # Main App component
+└── main.tsx            # Entry point
+```
+
+## Contributing
+
+Contributions are welcome! To contribute:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## Support
+
+For issues, questions, or suggestions, please open an [issue on GitHub](https://github.com/ayush-7677/cash-coach-spark/issues).
+
+## Deployment
+
+### Deploy to Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com)
+3. Click "New Project" and import your GitHub repository
+4. Set environment variables in Vercel dashboard
+5. Click "Deploy"
+
+### Deploy to Netlify
+
+1. Connect your GitHub repository on [netlify.com](https://netlify.com)
+2. Configure build settings:
+   - Build command: `npm run build` (or `bun run build`)
+   - Publish directory: `dist`
+3. Add environment variables in Site settings
+4. Deploy
 - Edit files directly within the Codespace and commit and push your changes once you're done.
 
 ## What technologies are used for this project?
